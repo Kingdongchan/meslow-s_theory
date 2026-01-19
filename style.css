@@ -12,9 +12,19 @@
 /* 삼각형 만들기 */
 #triangle{
     display: flex;
+    flex-direction: column;
+    width: 1000px;
     height: 700px;
     background-color: lightgray;
     clip-path: polygon(50% 0%,0% 100%,100% 100%);
-    flex-grow:1;
+    
 
+}
+
+.desire{
+    display: flex;
+    flex: 1;
+    border-bottom: 1px;
+    align-items: center;
+    justify-content: center;
 }
