@@ -1,5 +1,5 @@
 from http.server import HTTPServer, BaseHTTPRequestHandler
-
+ 
 class server_maker(BaseHTTPRequestHandler):
     def do_GET(self):
         self.send_response(200)
@@ -7,6 +7,10 @@ class server_maker(BaseHTTPRequestHandler):
         self.send_header("content-type", "text/html; charset=utf-8")
         self.end_headers()
         
+        with open("theory.html") as t:
+            content = t.read()
+            
+            self.wfile.write(content.encode("utf-8"))
 
 server = HTTPServer(("",8000), server_maker)
 
