@@ -30,3 +30,22 @@
     justify-content: center;
     text-align: center;
 }
+
+#first{
+    background-color: rgb(213, 213, 149);
+}
+
+#second{
+    background-color:  plum;
+}
+
+#third{
+    background-color: rgb(157, 157, 209);
+}
+
+#fourth{
+    background-color: rgb(168, 218, 168);
+}
+#fifth{
+    background-color: rgb(236, 187, 187);
+}
