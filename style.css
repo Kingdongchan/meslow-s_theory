@@ -3,9 +3,20 @@
     padding: 0;
     box-sizing: border-box;
 }
-
+/* 전체 틀 만들기 */
 #container{
     display: flex;
     height: 100vh;
+}
+
+/* 삼각형 만들기 */
+#triangle{
+    display: flex;
+    width: 700px;
+    height: 700px;
     background-color: lightgray;
+    justify-content: center;
+    flex-direction: column;
+    clip-path: polygon(50% 0%,0% 100%,100% 100%);
+
 }
