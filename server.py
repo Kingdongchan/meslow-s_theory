@@ -1,0 +1,16 @@
+from http.server import HTTPServer, BaseHTTPRequestHandler
+
+class server_maker(BaseHTTPRequestHandler):
+    def do_GET(self):
+        self.send_response(200)
+        
+        self.send_header("content-type", "text/html; charset=utf-8")
+        self.end_headers()
+        
+
+server = HTTPServer(("",8000), server_maker)
+
+try:
+    server.serve_forever()
+except:
+    pass
